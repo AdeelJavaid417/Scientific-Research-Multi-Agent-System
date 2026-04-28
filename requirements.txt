@@ -1,0 +1,50 @@
+# Core
+fastapi==0.115.0
+uvicorn[standard]==0.32.0
+pydantic==2.9.2
+pydantic-settings==2.6.1
+python-dotenv==1.0.1
+python-multipart==0.0.17
+
+# LangGraph & LangChain
+langgraph==0.2.53
+langchain==0.3.7
+langchain-core==0.3.19
+langchain-community==0.3.7
+langchain-groq==0.2.1
+langchain-text-splitters==0.3.2
+
+# LangSmith tracing
+langsmith==0.1.147
+
+# LLM & Embeddings
+groq==0.11.0
+sentence-transformers==3.2.1
+torch==2.5.1
+
+# Vector DB
+qdrant-client==1.12.0
+
+# PostgreSQL drivers
+psycopg2-binary==2.9.10
+pg8000==1.31.2
+sqlalchemy==2.0.36
+
+# Long-term memory
+mem0ai==0.1.29
+
+# APIs
+tavily-python==0.5.0
+requests==2.32.3
+aiohttp==3.11.7
+
+# Frontend
+streamlit==1.40.1
+
+# Document Processing
+pymupdf==1.24.14
+
+# Utilities
+loguru==0.7.2
+tenacity==9.0.0
+numpy==1.26.4
